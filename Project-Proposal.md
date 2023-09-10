@@ -1,14 +1,14 @@
-### Project Overview:
+### Project Overview
 The team wanted to build an application that would hold a user accountable for not reaching goals and give users the ability to manage their busy lives. To do this, the team wanted to build a cross platform goal-tracking and accountability app. It would be available for people on desktop and mobile, and would cater to people with busy schedules who need to stay motivated and reminded of tasks they need to complete; targeting those who need to plan and organize their lives. 
 
-### Requirements:
+### Requirements
 What the team is going to need is Visual Studio 2022 and being able to access the .NET Maui framework so we can develop the multi-platformed application. Since this is a newer framework created by Microsoft we are going to need some education on it by doing some research as well as get the environment setup as soon as we can for developing. We are able to use an Android Emulator for our testing with the android development and IOS development is using a “IOS Simulator” and we are able to test on different Apple devices within Visual Studio 2022. 
 
-### Feasibility:
+### Feasibility
 For this project, the team will have to learn more about full stack development as a whole, but we will be using a familiar language in C#/.NET Maui. There will be a learning curve associated with learning .NET Maui, but it is something the team thinks they can learn within the timeframe. There are many recent online resources to help while creating the project. With that being said, there could be challenges deploying to multiple platforms, and the team expects to have to troubleshoot those problems when they arise. Because of the cross platform capabilities of .NET Maui, it would be easier for the team to create the app for different devices instead of learning a whole new language and framework some of the team doesn’t know.
 
-### Motivation:
+### Motivation
 There are existing apps with similar functionalities like Google Calendar, Asana, Monday, and the Reminders app. The appeal of our application is that it takes functionality from both time management and reminders applications and puts it into one application to offer a unique workflow where a user can create and schedule a task, set goals, and hold the user accountable along the way.
 
-### Risks:
+### Risks
 One associated risk with doing this project is the team having issues with learning a new framework and how the framework implements cross platform functionality. The team can mitigate this risk with research and having daily stand-ups to talk about issues with development. Another possible issue could be the large project scope with this app. The team can mitigate this risk by prioritizing “core” features and utilizing agile methodologies and a project backlog.
