@@ -24,7 +24,7 @@
 
 **6. Create Goal Templates:**
 
-	• Develop predefined goal templates or categories (e.g., fitness, finance, personal development) that users can choose from when 	setting up their goals.
+	• Develop predefined goal templates or categories (e.g., fitness, finance, personal development) that users can choose from when setting up their goals.
 
 **7. Goal Setting and Tracking:**
 
