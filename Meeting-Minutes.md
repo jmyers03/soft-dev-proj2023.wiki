@@ -7,3 +7,14 @@ None
 
 ### Minutes
 Ensured everyone can access Github page and Project Proposal shared document. Established techniques in proposal. Discussed risks and motivations detailed in project proposal. Debated project topic with change imminent. 
+
+
+# 9/21/2023
+### Absent
+None
+
+### Duration
+ 1 hour 15minutes - 7:30pm to 8:45pm
+
+### Minutes
+Worked together on creating Issues within Github to be able to add our user stories. Shortly discussed some functionalities we would like to see in our web app as well as roles. Worked on getting Issues list with User Stories created. 
