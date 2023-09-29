@@ -20,7 +20,7 @@ None
 Worked together on creating Issues within Github to be able to add our user stories. Shortly discussed some functionalities we would like to see in our web app as well as roles. Worked on getting Issues list with User Stories created. 
 
 
-# 9/21/2023
+# 9/28/2023
 ### Absent
 Josh Meyers
 
@@ -28,4 +28,4 @@ Josh Meyers
  1 hour 15minutes - 7:30pm to 8:45pm
 
 ### Minutes
-Worked on object logic for UML and design documentation and documented how classes will relate.
+Worked on object logic for UML and design documentation and documented how classes will relate. Started a very rough draft of the class diagram. Watched UML tutorial video attached on Blackboard. Discussed how .NET Maui works. 
