@@ -29,3 +29,13 @@ Josh Meyers
 
 ### Minutes
 Worked on object logic for UML and design documentation and documented how classes will relate. Started a very rough draft of the class diagram. Watched UML tutorial video attached on Blackboard. Discussed how .NET Maui works. 
+
+# 10/3/2023
+### Absent
+None 
+
+### Duration
+ 1 hour 30 mins - 7:30pm to 9:00pm 
+
+### Minutes
+Watched UML diagram breakdown video as team. Completed 3/4's of UML model as team. Discussed and made decisions on deeper end functionality goals of app. Planning on another work session on 10/5 to go over design documentation, UI mock up, and finish UML diagram. 
