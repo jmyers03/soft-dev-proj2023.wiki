@@ -22,7 +22,7 @@ Worked together on creating Issues within Github to be able to add our user stor
 
 # 9/28/2023
 ### Absent
-Josh Meyers
+Josh Myers
 
 ### Duration
  1 hour 15minutes - 7:30pm to 8:45pm
@@ -39,3 +39,13 @@ None
 
 ### Minutes
 Watched UML diagram breakdown video as team. Completed 3/4's of UML model as team. Discussed and made decisions on deeper end functionality goals of app. Planning on another work session on 10/5 to go over design documentation, UI mock up, and finish UML diagram. 
+
+# 10/5/2023
+### Absent
+None 
+
+### Duration
+ 2 hour 30 mins - 6:00pm to 8:30pm 
+
+### Minutes
+Reviewed UML syntax and completed UML Class Diagram. Started UML Component Diagram. Started and completed UI Mockup in Lucid Chart. 
