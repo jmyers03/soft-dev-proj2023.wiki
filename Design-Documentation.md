@@ -1,1 +1,1 @@
-![Class Diagram](/images_for_wiki/UML Class Diagram Final.pdf)
+![Class Diagram](/docs/images_for_wiki/UML Class Diagram Final.pdf)
