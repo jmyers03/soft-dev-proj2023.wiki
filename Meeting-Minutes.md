@@ -50,7 +50,7 @@ None
 ### Minutes
 Reviewed UML syntax and completed UML Class Diagram. Started UML Component Diagram. Started and completed UI Mockup in Lucid Chart. 
 
-# 10/5/2023
+# 10/12/2023
 ### Absent
 None 
 
