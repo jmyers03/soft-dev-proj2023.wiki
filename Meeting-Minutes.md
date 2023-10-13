@@ -49,3 +49,13 @@ None
 
 ### Minutes
 Reviewed UML syntax and completed UML Class Diagram. Started UML Component Diagram. Started and completed UI Mockup in Lucid Chart. 
+
+# 10/5/2023
+### Absent
+None 
+
+### Duration
+ 1 hour 30 mins - 7:30pm to 9:00pm 
+
+### Minutes
+All cloned repos and ensured we could run solution locally. Created new issues around getting coding starting. Began getting branches organized. Finalizing branches and git fluency next meeting. 
