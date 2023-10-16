@@ -59,3 +59,13 @@ None
 
 ### Minutes
 All cloned repos and ensured we could run solution locally. Created new issues around getting coding starting. Began getting branches organized. Finalizing branches and git fluency next meeting. 
+
+# 10/16/2023
+### Absent
+None 
+
+### Duration
+ 1 hour - 8:50am to 9:50am 
+
+### Minutes
+Met with Dr. Han: Had some getting started suggestions regarding workflow and branches (decided on just individual branches for each developer and not issue based branches). Also got discussion on getting started with individual coding assignments. Also updated meeting schedule. 
