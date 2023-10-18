@@ -69,3 +69,13 @@ None
 
 ### Minutes
 Met with Dr. Han: Had some getting started suggestions regarding workflow and branches (decided on just individual branches for each developer and not issue based branches). Also got discussion on getting started with individual coding assignments. Also updated meeting schedule. 
+
+# 10/17/2023
+### Absent
+None 
+
+### Duration
+ 2 hours 30 mins - 7:30pm to 10:00pm 
+
+### Minutes
+Became experts on branching and started getting actual commits nailed down. Added priority levels to tasks in Issues tab. Created rest of tasks
