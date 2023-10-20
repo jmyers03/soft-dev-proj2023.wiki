@@ -79,3 +79,13 @@ None
 
 ### Minutes
 Became experts on branching and started getting actual commits nailed down. Added priority levels to tasks in Issues tab. Created rest of tasks
+
+# 10/19/2023
+### Absent
+Josh Meyers, Jeremy LeVine
+
+### Duration
+ 2 hours 30 mins - 7:30pm to 9:00pm 
+
+### Minutes
+Went over .NET Maui basics and troubleshot git credentials and file path issue
