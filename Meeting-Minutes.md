@@ -89,3 +89,13 @@ Josh Meyers, Jeremy LeVine
 
 ### Minutes
 Went over .NET Maui basics and troubleshot git credentials and file path issue
+
+# 10/23/2023
+### Absent
+Kairvi Bhat
+
+### Duration
+ 1 hour and 30 mins - 9:00AM - 10:30AM 
+
+### Minutes
+Discussed project status with Dr. Han the first 30 mins. Worked in github trying to solve some some persisting technical challenges we are facing with them. 
