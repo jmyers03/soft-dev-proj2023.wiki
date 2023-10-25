@@ -99,3 +99,13 @@ Kairvi Bhat
 
 ### Minutes
 Discussed project status with Dr. Han the first 30 mins. Worked in github trying to solve some some persisting technical challenges we are facing with them. 
+
+# 10/24/2023
+### Absent
+None
+
+### Duration
+ 1 hour - 7:30PM - 8:30PM
+
+### Minutes
+Progress reports and connecting on what is next steps for individuals and the group as a whole.
