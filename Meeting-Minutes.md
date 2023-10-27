@@ -109,3 +109,13 @@ None
 
 ### Minutes
 Progress reports and connecting on what is next steps for individuals and the group as a whole.
+
+# 10/26/2023
+### Absent
+None
+
+### Duration
+ 2 hour - 7:30PM - 9:30PM
+
+### Minutes
+Work night. Established App name. Everyone worked on individual issues with git together as a team and some minor runtime errors. Pushed Dashboard UI to main. 
